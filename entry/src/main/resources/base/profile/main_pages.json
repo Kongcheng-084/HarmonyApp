@@ -1,0 +1,15 @@
+{
+  "src": [
+    "pages/Index" ,
+    "pages/demo/Login",
+    "pages/demo/DeptCategory",
+    "pages/demo/Register",
+    "pages/demo/MainPage",
+    "pages/demo/ProfilePage",
+    "pages/demo/DoctorPage",
+    "pages/demo/ConfirmPage",
+    "pages/demo/SuccessPage",
+    "pages/demo/RecordPage",
+    "pages/demo/AddPatientPage"
+  ]
+}
