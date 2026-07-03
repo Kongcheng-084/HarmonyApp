@@ -1,6 +1,6 @@
 # 医院预约挂号 App
 
-基于 HarmonyOS / ArkTS 开发的医院预约挂号移动端应用，连接 Java/Spring Boot 后端，实现从科室选择到预约完成的完整就诊流程。
+基于 HarmonyOS / ArkTS 开发的医院预约挂号移动端应用，连接 Java/Spring Boot 后端，实现从科室选择到预约完成的完整挂号流程。
 
 ## 技术栈
 
